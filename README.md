@@ -12,4 +12,4 @@ These files contain code to compute a lattice-based encryption system, specifica
 - (Download the zip file.) Open up the code in the final-code-mth399/ terminal.
 - Enter the plaintext you want to encode in plaintext.txt.
 - Run this command in the terminal: python3 generate.py
-- Read the output in the terminal or in ciphertxt_package.json. # mth399_final_code
+- Read the output in the terminal or in ciphertxt_package.json. 
